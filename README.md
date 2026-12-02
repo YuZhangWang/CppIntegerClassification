@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/57IntegerClassification` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppIntegerClassification`](https://github.com/YuZhangWang/CppIntegerClassification) |
-| 配套博客 | [Integer Classification](https://yuzhang.wang/project-cpp-integer-classification/) |
+| 配套博客 | [Integer Classification](https://yuzhang.wang/208-cpp-integer-classification/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Integer Classification](https://yuzhang.wang/project-cpp-integer-classification/)
+- 博客文章：[Integer Classification](https://yuzhang.wang/208-cpp-integer-classification/)
 - GitHub 仓库：[CppIntegerClassification](https://github.com/YuZhangWang/CppIntegerClassification)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
